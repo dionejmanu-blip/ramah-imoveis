@@ -1,129 +1,178 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Ramáh Imóveis | Encontre seu próximo imóvel</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ramáh Imóveis | Encontre seu próximo imóvel</title>
 <style>
-:root{--green:#17352d;--green2:#23483d;--gold:#d8bd84;--cream:#f7f5f0;--ink:#17231e;--muted:#66716c}*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:white}a{text-decoration:none;color:inherit}.top{background:var(--green);color:white;padding:18px 6%;display:flex;align-items:center;justify-content:space-between;gap:20px}.logo{font-weight:800;letter-spacing:2px;color:var(--gold);font-size:24px}.logo small{display:block;color:#fff;font-size:10px;letter-spacing:4px;margin-top:4px}.nav{display:flex;gap:28px;font-size:14px}.nav a:hover{color:var(--gold)}.hero{min-height:570px;background:linear-gradient(90deg,rgba(15,37,31,.92),rgba(15,37,31,.52),rgba(15,37,31,.12)),url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2000&q=85') center/cover;color:white;padding:90px 6% 50px;display:flex;align-items:center}.hero-content{max-width:650px}.eyebrow{color:var(--gold);font-size:12px;font-weight:700;letter-spacing:3px}.hero h1{font-size:clamp(38px,5vw,64px);line-height:1.06;margin:18px 0}.hero p{font-size:18px;color:#e4e9e6;line-height:1.6;max-width:540px}.btn{display:inline-block;background:var(--gold);color:var(--green);font-weight:800;padding:15px 22px;border-radius:5px;margin-top:18px}.search{margin:-35px auto 0;position:relative;background:white;padding:22px;max-width:1100px;width:88%;box-shadow:0 12px 35px #0001;border-radius:10px;display:flex;gap:12px;flex-wrap:wrap}.search select,.search input{flex:1;min-width:150px;padding:14px;border:1px solid #ddd;border-radius:5px;background:white;color:#333}.search button{background:var(--green);color:white;border:0;padding:14px 24px;border-radius:5px;font-weight:700;cursor:pointer}.section{padding:75px 6%}.section h2{font-size:34px;margin:0 0 12px}.sub{color:var(--muted);margin-bottom:35px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.card{border:1px solid #e8e8e5;border-radius:10px;overflow:hidden;background:white}.card img{width:100%;height:230px;object-fit:cover}.cardbody{padding:20px}.tag{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--green2);font-weight:800}.card h3{margin:10px 0 8px;font-size:20px}.price{color:var(--green);font-size:22px;font-weight:800}.details{color:var(--muted);font-size:14px;margin:12px 0}.card .btn{margin-top:5px;padding:12px 16px}.band{background:var(--cream);padding:65px 6%;display:flex;align-items:center;justify-content:space-between;gap:30px}.band h2{font-size:32px;max-width:600px}.band p{color:var(--muted);max-width:600px;line-height:1.6}.about{background:var(--green);color:white;padding:70px 6%;text-align:center}.about h2{color:var(--gold)}.about p{max-width:720px;margin:15px auto;line-height:1.7;color:#e1e8e4}.footer{background:#10251f;color:#dbe2de;padding:35px 6%;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.footer .logo{font-size:20px}.whats{position:fixed;right:22px;bottom:22px;background:#25d366;color:white;padding:15px 20px;border-radius:50px;font-weight:800;box-shadow:0 5px 18px #0003;z-index:5}.note{font-size:12px;color:#9ba5a0;margin-top:10px}@media(max-width:800px){.nav{gap:12px;font-size:12px}.cards{grid-template-columns:1fr}.hero{min-height:480px;padding-top:60px}.band{display:block}.search{width:92%}}@media(max-width:540px){.top{align-items:flex-start;flex-direction:column}.nav{flex-wrap:wrap}.hero h1{font-size:40px}.search button{width:100%}}
-</style></head>
+:root{--green:#17352d;--green2:#23483d;--gold:#d8bd84;--cream:#f7f5f0;--ink:#17231e;--muted:#66716c}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff}
+a{text-decoration:none;color:inherit}
+.top{background:var(--green);color:#fff;padding:18px 6%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-weight:800;letter-spacing:2px;color:var(--gold);font-size:24px}
+.logo small{display:block;color:#fff;font-size:10px;letter-spacing:4px;margin-top:4px}
+.nav{display:flex;gap:28px;font-size:14px}
+.nav a:hover{color:var(--gold)}
+.hero{min-height:540px;background:linear-gradient(90deg,rgba(15,37,31,.92),rgba(15,37,31,.52),rgba(15,37,31,.12)),url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2000&q=85') center/cover;color:#fff;padding:85px 6% 50px;display:flex;align-items:center}
+.hero-content{max-width:650px}
+.eyebrow{color:var(--gold);font-size:12px;font-weight:700;letter-spacing:3px}
+.hero h1{font-size:clamp(38px,5vw,64px);line-height:1.06;margin:18px 0}
+.hero p{font-size:18px;color:#e4e9e6;line-height:1.6;max-width:540px}
+.btn{display:inline-block;background:var(--gold);color:var(--green);font-weight:800;padding:14px 21px;border-radius:5px;margin-top:12px;border:0;cursor:pointer}
+.section{padding:70px 6%}
+.section h2{font-size:34px;margin:0 0 12px}
+.sub{color:var(--muted);margin-bottom:32px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:24px}
+.card{border:1px solid #e8e8e5;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 5px 18px #0000000b}
+.card>img{width:100%;height:240px;object-fit:cover;display:block}
+.cardbody{padding:20px}
+.tag{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--green2);font-weight:800}
+.card h3{margin:10px 0 8px;font-size:21px;color:var(--green)}
+.price{color:var(--green);font-size:22px;font-weight:800}
+.details{color:var(--muted);font-size:14px;margin:12px 0;line-height:1.55}
+.card .btn{margin-top:5px;padding:12px 16px}
+.band{background:var(--cream);padding:60px 6%;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.band h2{font-size:32px;max-width:600px}
+.band p{color:var(--muted);max-width:600px;line-height:1.6}
+.about{background:var(--green);color:#fff;padding:65px 6%;text-align:center}
+.about h2{color:var(--gold)}
+.about p{max-width:720px;margin:15px auto;line-height:1.7;color:#e1e8e4}
+.footer{background:#10251f;color:#dbe2de;padding:35px 6%;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}
+.footer .logo{font-size:20px}
+.whats{position:fixed;right:22px;bottom:22px;background:#25d366;color:#fff;padding:15px 20px;border-radius:50px;font-weight:800;box-shadow:0 5px 18px #0003;z-index:5}
+.modal{display:none;position:fixed;inset:0;background:#000b;z-index:20;overflow:auto;padding:25px 14px}
+.modal.open{display:block}
+.modalbox{background:#fff;max-width:1000px;margin:20px auto;border-radius:14px;overflow:hidden;position:relative}
+.close{position:absolute;right:14px;top:12px;border:0;background:#17352d;color:white;border-radius:50%;width:42px;height:42px;font-size:25px;cursor:pointer;z-index:2}
+.modalcontent{padding:28px}
+.gallery-main{width:100%;height:min(58vw,520px);object-fit:cover;border-radius:9px;background:#eee}
+.thumbs{display:flex;gap:9px;overflow-x:auto;padding:12px 0}
+.thumbs img{width:105px;height:75px;object-fit:cover;border-radius:6px;cursor:pointer;border:3px solid transparent;flex-shrink:0}
+.thumbs img:hover{border-color:var(--gold)}
+.specs{line-height:1.7;color:#4e5a54}
+.modalcontent h2{color:var(--green);margin:12px 0}
+.modalcontent ul{padding-left:22px;line-height:1.8}
+@media(max-width:700px){.top{align-items:flex-start;flex-direction:column}.nav{flex-wrap:wrap;gap:13px}.hero{min-height:450px;padding-top:55px}.band{display:block}.section{padding:50px 5%}.modalcontent{padding:18px}.gallery-main{height:270px}}
+</style>
+</head>
 <body>
-<header class="top"><a class="logo" href="#">RAMÁH<small>IMÓVEIS</small></a><nav class="nav"><a href="#inicio">Início</a><a href="#imoveis">Imóveis</a><a href="#investimentos">Investimentos</a><a href="#sobre">Quem somos</a><a href="#contato">Contato</a></nav></header>
-<section class="hero" id="inicio"><div class="hero-content"><div class="eyebrow">EXCLUSIVIDADE • CONFIANÇA • OPORTUNIDADE</div><h1>O imóvel certo.<br>O começo de uma nova história.</h1><p>Descubra imóveis selecionados para morar, investir e conquistar seus sonhos.</p><a class="btn" href="#imoveis">ENCONTRE SEU IMÓVEL</a></div></section>
-<form class="search" action="#imoveis"><select aria-label="Tipo de imóvel"><option>Todos os imóveis</option><option>Casa</option><option>Apartamento</option><option>Terreno</option><option>Imóvel comercial</option></select><input placeholder="Cidade ou região" aria-label="Cidade ou região"><select aria-label="Finalidade"><option>Comprar</option><option>Investir</option></select><button type="submit">BUSCAR IMÓVEIS</button></form>
-<section class="section" id="imoveis"><h2>Imóveis em destaque</h2><div class="sub">Confira algumas oportunidades selecionadas pela Ramáh Imóveis.</div><div class="cards">
-<article class="card"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="Casa moderna"><div class="cardbody"><div class="tag">Casa • Destaque</div><h3>Residência contemporânea</h3><div class="price">Consulte o valor</div><div class="details">Projeto moderno • Acabamento sofisticado • Excelente localização</div><a class="btn" href="#contato">Tenho interesse</a></div></article>
-<article class="card"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" alt="Interior de residência"><div class="cardbody"><div class="tag">Residencial</div><h3>Espaço para viver bem</h3><div class="price">Consulte o valor</div><div class="details">Ambientes amplos • Conforto • Ótima oportunidade</div><a class="btn" href="#contato">Tenho interesse</a></div></article>
-<article class="card"><img src="https://images.unsplash.com/photo-1500384053589-4e4c4b5b5b5b?auto=format&fit=crop&w=900&q=80" alt="Terreno e paisagem"><div class="cardbody"><div class="tag">Terrenos • Investimento</div><h3>Oportunidades para investir</h3><div class="price">Consulte o valor</div><div class="details">Opções para construir • Investir • Planejar o futuro</div><a class="btn" href="#contato">Tenho interesse</a></div></article>
-</div></section>
-<section class="band" id="investimentos"><div><div class="eyebrow">OPORTUNIDADES</div><h2>Mais do que imóveis, oportunidades para o seu futuro.</h2><p>Explore opções de compra, patrimônio e investimento imobiliário. Nossa missão é aproximar você de boas oportunidades com atendimento próximo e transparente.</p><a class="btn" href="#contato">FALE COM UM CONSULTOR</a></div></section>
-<section class="about" id="sobre"><h2>Ramáh Imóveis</h2><p>Conectamos pessoas a oportunidades imobiliárias. Trabalhamos com dedicação para ajudar você a encontrar o imóvel ideal, seja para morar, realizar um sonho ou investir com visão de futuro.</p></section>
-<footer class="footer" id="contato"><div><div class="logo">RAMÁH<small>IMÓVEIS</small></div><p>O imóvel certo. O começo de uma nova história.</p></div><div><strong>Fale conosco</strong><p>Atendimento personalizado pelo WhatsApp</p><a class="btn" href="https://wa.me/5544999030144">CHAMAR NO WHATSAPP</a><div class="note">.</div></div><div><strong>Redes sociais</strong><p>Instagram • Facebook</p></div></footer>
-<a class="whats" href="https://wa.me/5544999030144" aria-label="WhatsApp">WhatsApp</a>
-  <!-- VITRINE DE IMÓVEIS RAMÁ IMÓVEIS -->
-<section id="vitrine-imoveis" style="padding:60px 20px;background:#f8f8f5;">
-  <div style="max-width:1200px;margin:auto;">
-    <h2 style="text-align:center;font-size:32px;color:#173c32;">
-      Encontre seu próximo imóvel
-    </h2>
-    <p style="text-align:center;color:#666;margin-bottom:35px;">
-      Oportunidades selecionadas para morar e investir.
-    </p>
+<header class="top">
+  <a class="logo" href="#">RAMÁH<small>IMÓVEIS</small></a>
+  <nav class="nav"><a href="#inicio">Início</a><a href="#imoveis">Imóveis</a><a href="#investimentos">Investimentos</a><a href="#sobre">Quem somos</a><a href="#contato">Contato</a></nav>
+</header>
 
-    <div id="lista-imoveis" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px;">
-
-   <!-- IMÓVEL 1 -->
-<article style="background:white;border-radius:14px;overflow:hidden;box-shadow:0 4px 15px rgba(0,0,0,.08);">
-
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px;">
-    <img src="https://res.cloudinary.com/rhr8upgv/image/upload/v1795919195/WhatsApp_Image_2026-09-11_at_12.13.48_1.jpg" style="width:100%;height:220px;object-fit:cover;grid-column:span 2;" alt="Residência de alto padrão">
-
-    <img src="https://res.cloudinary.com/rhr8upgv/image/upload/v1795919195/WhatsApp_Image_2026-09-11_at_12.13.47_1.jpg" style="width:100%;height:140px;object-fit:cover;" alt="Casa">
-
-    <img src="https://res.cloudinary.com/rhr8upgv/image/upload/v1795919195/WhatsApp_Image_2026-09-11_at_12.13.38_-_Copia.jpg" style="width:100%;height:140px;object-fit:cover;" alt="Casa">
-
-    <img src="https://res.cloudinary.com/rhr8upgv/image/upload/v1795919195/WhatsApp_Image_2026-09-11_at_12.13.48.jpg" style="width:100%;height:140px;object-fit:cover;" alt="Casa">
-
-    <img src="https://res.cloudinary.com/rhr8upgv/image/upload/v1795919195/WhatsApp_Image_2026-09-11_at_12.13.35_1.jpg" style="width:100%;height:140px;object-fit:cover;" alt="Casa">
-
-    <img src="https://res.cloudinary.com/rhr8upgv/image/upload/v1795919195/WhatsApp_Image_2026-09-11_at_12.13.46_2.jpg" style="width:100%;height:140px;object-fit:cover;" alt="Casa">
-
-    <img src="https://res.cloudinary.com/rhr8upgv/image/upload/v1795919195/WhatsApp_Image_2026-09-11_at_12.13.40.jpg" style="width:100%;height:140px;object-fit:cover;" alt="Casa">
-
-    <img src="https://res.cloudinary.com/rhr8upgv/image/upload/v1795919195/WhatsApp_Image_2026-09-11_at_12.13.44_2.jpg" style="width:100%;height:140px;object-fit:cover;grid-column:span 2;" alt="Casa">
-  </div>
-
-  <div style="padding:22px;">
-
-    <span style="color:#b18a45;font-weight:bold;">CASA DE ALTO PADRÃO</span>
-
-    <h3 style="color:#173c32;">Residência de Luxo em Porto Rico</h3>
-
-    <p>342 m² construídos | Terreno de 450 m²</p>
-
-    <p><strong>5 suítes totalmente mobiliadas e decoradas</strong></p>
-
-    <p>Residência sofisticada, totalmente mobiliada e decorada, com ambientes integrados, conforto, tecnologia e estrutura completa para momentos especiais.</p>
-
-    <ul>
-      <li>5 suítes com cortinas e ar-condicionado Inverter</li>
-      <li>Suítes preparadas para até 4 pessoas cada</li>
-      <li>Persianas automatizadas em alumínio</li>
-      <li>Espaço gourmet mobiliado e decorado</li>
-      <li>Churrasqueira automatizada</li>
-      <li>Fogão, forno, micro-ondas e lava-louças Brastemp 15 serviços</li>
-      <li>Sala de jantar e sala de TV integradas</li>
-      <li>TV na sala e em todos os quartos</li>
-      <li>Lavanderia mobiliada com máquina de lavar roupas</li>
-      <li>Ar-condicionado K7 no espaço gourmet</li>
-      <li>Garagem para lancha e camionete</li>
-      <li>Armário para objetos na garagem</li>
-      <li>Piscina com hidromassagem e aquecimento solar</li>
-      <li>Aquecedor solar de 600 litros, alta pressão</li>
-    </ul>
-
-    <h3 style="color:#173c32;">R$ 4.700.000</h3>
-
-    <a href="https://wa.me/5544999030144?text=Tenho%20interesse%20na%20residencia%20em%20Porto%20Rico"
-       style="display:block;background:#173c32;color:white;text-align:center;padding:13px;border-radius:8px;text-decoration:none;">
-      Tenho interesse
-    </a>
-
-  </div>
-</article>
-
-      <!-- IMÓVEL 2 -->
-      <article style="background:white;border-radius:14px;overflow:hidden;box-shadow:0 4px 15px rgba(0,0,0,.08);">
-        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
-             style="width:100%;height:230px;object-fit:cover;" alt="Apartamento">
-        <div style="padding:22px;">
-          <span style="color:#b18a45;font-weight:bold;">APARTAMENTO</span>
-          <h3 style="color:#173c32;">Apartamento exemplo</h3>
-          <p>Localização: Londrina - PR</p>
-          <h3 style="color:#173c32;">Consulte o valor</h3>
-          <a href="https://wa.me/5544999030144?text=Tenho%20interesse%20no%20apartamento"
-             style="display:block;background:#173c32;color:white;text-align:center;padding:13px;border-radius:8px;text-decoration:none;">
-            Tenho interesse
-          </a>
-        </div>
-      </article>
-
-      <!-- IMÓVEL 3 -->
-      <article style="background:white;border-radius:14px;overflow:hidden;box-shadow:0 4px 15px rgba(0,0,0,.08);">
-        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80"
-             style="width:100%;height:230px;object-fit:cover;" alt="Terreno">
-        <div style="padding:22px;">
-          <span style="color:#b18a45;font-weight:bold;">TERRENO</span>
-          <h3 style="color:#173c32;">Terreno exemplo</h3>
-          <p>Localização: Região de Maringá</p>
-          <h3 style="color:#173c32;">Consulte o valor</h3>
-          <a href="https://wa.me/5544999030144?text=Tenho%20interesse%20no%20terreno"
-             style="display:block;background:#173c32;color:white;text-align:center;padding:13px;border-radius:8px;text-decoration:none;">
-            Tenho interesse
-          </a>
-        </div>
-      </article>
-
-    </div>
+<section class="hero" id="inicio">
+  <div class="hero-content">
+    <div class="eyebrow">EXCLUSIVIDADE • CONFIANÇA • OPORTUNIDADE</div>
+    <h1>O imóvel certo.<br>O começo de uma nova história.</h1>
+    <p>Descubra imóveis selecionados para morar, investir e conquistar seus sonhos.</p>
+    <a class="btn" href="#imoveis">ENCONTRE SEU IMÓVEL</a>
   </div>
 </section>
-<!-- FIM DA VITRINE -->
-</body></html>
+
+<section class="section" id="imoveis">
+  <h2>Imóveis em destaque</h2>
+  <div class="sub">Confira as oportunidades selecionadas pela Ramáh Imóveis. Clique em “Ver imóvel” para conhecer fotos e detalhes.</div>
+  <div class="cards">
+    <article class="card">
+      <img src="https://res.cloudinary.com/rhr8upgv/image/upload/v1795919195/WhatsApp_Image_2026-09-11_at_12.13.48_1.jpg" alt="Residência de luxo em Porto Rico">
+      <div class="cardbody">
+        <div class="tag">Casa • Alto padrão</div>
+        <h3>Residência de Luxo em Porto Rico</h3>
+        <div class="price">R$ 4.700.000</div>
+        <div class="details">342 m² construídos • Terreno de 450 m² • 5 suítes</div>
+        <button class="btn" type="button" onclick="abrirImovel()">VER IMÓVEL</button>
+      </div>
+    </article>
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" alt="Apartamento">
+      <div class="cardbody">
+        <div class="tag">Apartamento</div>
+        <h3>Oportunidade em apartamento</h3>
+        <div class="price">Consulte o valor</div>
+        <div class="details">Entre em contato para receber informações e disponibilidade.</div>
+        <a class="btn" href="https://wa.me/5544999030144?text=Tenho%20interesse%20em%20um%20apartamento">TENHO INTERESSE</a>
+      </div>
+    </article>
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80" alt="Terreno">
+      <div class="cardbody">
+        <div class="tag">Terreno • Investimento</div>
+        <h3>Oportunidade em terreno</h3>
+        <div class="price">Consulte o valor</div>
+        <div class="details">Entre em contato para conhecer as opções disponíveis.</div>
+        <a class="btn" href="https://wa.me/5544999030144?text=Tenho%20interesse%20em%20um%20terreno">TENHO INTERESSE</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="band" id="investimentos">
+  <div><div class="eyebrow">OPORTUNIDADES</div><h2>Mais do que imóveis, oportunidades para o seu futuro.</h2>
+  <p>Explore opções de compra, patrimônio e investimento imobiliário. Nossa missão é aproximar você de boas oportunidades com atendimento próximo e transparente.</p>
+  <a class="btn" href="https://wa.me/5544999030144">FALE COM UM CONSULTOR</a></div>
+</section>
+
+<section class="about" id="sobre">
+  <h2>Ramáh Imóveis</h2>
+  <p>Conectamos pessoas a oportunidades imobiliárias. Trabalhamos com dedicação para ajudar você a encontrar o imóvel ideal, seja para morar, realizar um sonho ou investir com visão de futuro.</p>
+</section>
+
+<footer class="footer" id="contato">
+  <div><div class="logo">RAMÁH<small>IMÓVEIS</small></div><p>O imóvel certo. O começo de uma nova história.</p></div>
+  <div><strong>Fale conosco</strong><p>Atendimento personalizado pelo WhatsApp</p><a class="btn" href="https://wa.me/5544999030144">CHAMAR NO WHATSAPP</a></div>
+  <div><strong>Redes sociais</strong><p>Instagram • Facebook</p></div>
+</footer>
+<a class="whats" href="https://wa.me/5544999030144" aria-label="WhatsApp">WhatsApp</a>
+
+<div class="modal" id="modalImovel" role="dialog" aria-modal="true" aria-label="Detalhes da residência em Porto Rico" onclick="fecharFora(event)">
+  <div class="modalbox">
+    <button class="close" type="button" onclick="fecharImovel()" aria-label="Fechar">×</button>
+    <div class="modalcontent">
+      <div class="tag">CASA DE ALTO PADRÃO</div>
+      <h2>Residência de Luxo em Porto Rico</h2>
+      <img class="gallery-main" id="fotoPrincipal" src="https://res.cloudinary.com/rhr8upgv/image/upload/v1795919195/WhatsApp_Image_2026-09-11_at_12.13.48_1.jpg" alt="Residência de luxo em Porto Rico">
+      <div class="thumbs" aria-label="Galeria de fotos">
+        <img onclick="trocarFoto(this)" src="https://res.cloudinary.com/rhr8upgv/image/upload/v1795919195/WhatsApp_Image_2026-09-11_at_12.13.48_1.jpg" alt="Foto 1">
+        <img onclick="trocarFoto(this)" src="https://res.cloudinary.com/rhr8upgv/image/upload/v1795919195/WhatsApp_Image_2026-09-11_at_12.13.47_1.jpg" alt="Foto 2">
+        <img onclick="trocarFoto(this)" src="https://res.cloudinary.com/rhr8upgv/image/upload/v1795919195/WhatsApp_Image_2026-09-11_at_12.13.38_-_Copia.jpg" alt="Foto 3">
+        <img onclick="trocarFoto(this)" src="https://res.cloudinary.com/rhr8upgv/image/upload/v1795919195/WhatsApp_Image_2026-09-11_at_12.13.48.jpg" alt="Foto 4">
+        <img onclick="trocarFoto(this)" src="https://res.cloudinary.com/rhr8upgv/image/upload/v1795919195/WhatsApp_Image_2026-09-11_at_12.13.35_1.jpg" alt="Foto 5">
+        <img onclick="trocarFoto(this)" src="https://res.cloudinary.com/rhr8upgv/image/upload/v1795919195/WhatsApp_Image_2026-09-11_at_12.13.46_2.jpg" alt="Foto 6">
+        <img onclick="trocarFoto(this)" src="https://res.cloudinary.com/rhr8upgv/image/upload/v1795919195/WhatsApp_Image_2026-09-11_at_12.13.40.jpg" alt="Foto 7">
+        <img onclick="trocarFoto(this)" src="https://res.cloudinary.com/rhr8upgv/image/upload/v1795919195/WhatsApp_Image_2026-09-11_at_12.13.44_2.jpg" alt="Foto 8">
+      </div>
+      <h2>R$ 4.700.000</h2>
+      <p class="specs"><strong>342 m² construídos | Terreno de 450 m² | 5 suítes totalmente mobiliadas e decoradas.</strong></p>
+      <p>Residência sofisticada, totalmente mobiliada e decorada, com ambientes integrados, conforto, tecnologia e estrutura completa para momentos especiais.</p>
+      <ul>
+        <li>5 suítes com cortinas e ar-condicionado Inverter</li>
+        <li>Suítes preparadas para até 4 pessoas cada</li>
+        <li>Persianas automatizadas em alumínio</li>
+        <li>Espaço gourmet mobiliado e decorado</li>
+        <li>Churrasqueira automatizada</li>
+        <li>Fogão, forno, micro-ondas e lava-louças Brastemp 15 serviços</li>
+        <li>Sala de jantar e sala de TV integradas</li>
+        <li>TV na sala e em todos os quartos</li>
+        <li>Lavanderia mobiliada com máquina de lavar roupas</li>
+        <li>Ar-condicionado K7 no espaço gourmet</li>
+        <li>Garagem para lancha e camionete</li>
+        <li>Armário para objetos na garagem</li>
+        <li>Piscina com hidromassagem e aquecimento solar</li>
+        <li>Aquecedor solar de 600 litros, alta pressão</li>
+      </ul>
+      <a class="btn" href="https://wa.me/5544999030144?text=Tenho%20interesse%20na%20residencia%20em%20Porto%20Rico">TENHO INTERESSE — FALAR NO WHATSAPP</a>
+    </div>
+  </div>
+</div>
+
+<script>
+function abrirImovel(){document.getElementById('modalImovel').classList.add('open');document.body.style.overflow='hidden'}
+function fecharImovel(){document.getElementById('modalImovel').classList.remove('open');document.body.style.overflow=''}
+function fecharFora(event){if(event.target.id==='modalImovel')fecharImovel()}
+function trocarFoto(img){document.getElementById('fotoPrincipal').src=img.src}
+document.addEventListener('keydown',function(event){if(event.key==='Escape')fecharImovel()});
+</script>
+</body>
+</html>
