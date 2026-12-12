@@ -56,10 +56,10 @@ a{text-decoration:none;color:inherit}
 .modalcontent ul{padding-left:22px;line-height:1.8}
 @media(max-width:700px){.top{align-items:flex-start;flex-direction:column}.nav{flex-wrap:wrap;gap:13px}.hero{min-height:450px;padding-top:55px}.band{display:block}.section{padding:50px 5%}.modalcontent{padding:18px}.gallery-main{height:270px}}
 
-.leisure-cover{position:relative;display:block;width:100%;height:250px;padding:0;border:0;cursor:pointer;overflow:hidden;background:#eee;border-radius:12px 12px 0 0}
+.leisure-card-only-cover{width:100%;max-width:330px;justify-self:start}.leisure-cover{position:relative;appearance:none;display:block;width:100%;height:210px;padding:0;margin:0;border:0;cursor:pointer;overflow:hidden;background:#eee;border-radius:12px 12px 0 0;line-height:0;font-size:0}
 .leisure-cover img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .25s}
 .leisure-cover:hover img{transform:scale(1.025)}
-.leisure-cover span{position:absolute;left:0;right:0;bottom:0;padding:13px 10px;background:linear-gradient(transparent,rgba(0,0,0,.78));color:white;font-weight:700;font-size:12px;letter-spacing:.4px;text-align:center}
+.leisure-cover span{display:none}
 .leisure-modal{display:none;position:fixed;z-index:9999;inset:0;background:rgba(0,0,0,.78);padding:20px;overflow:auto}
 .leisure-modal.open{display:block}
 .leisure-modal-box{position:relative;max-width:850px;margin:25px auto;background:#fff;border-radius:16px;overflow:hidden}
